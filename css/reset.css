@@ -1,0 +1,89 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: inherit;
+}
+
+/* ======================================== */
+/* ФУТЕР                                    */
+/* ======================================== */
+
+.footer {
+    padding: 64px 0;
+    background: var(--bg-gray);
+}
+
+/* Сетка футера — 4 колонки с одинаковыми отступами */
+.footer-grid {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+/* Одна колонка футера */
+.footer-col {
+    flex: 1;
+}
+
+/* Логотип */
+.footer-logo {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 32px;  /* ← Расстояние до текста P2 */
+}
+
+/* Заголовок H4 в колонках */
+.footer-col .text-h4 {
+    margin-bottom: 16px;
+}
+
+/* Список в колонках */
+.footer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Ссылки в списке */
+.footer-list a {
+    color: var(--text-primary);
+    transition: 0.3s;
+}
+
+.footer-list a:hover {
+    color: var(--primary-dark);
+}
